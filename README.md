@@ -74,6 +74,13 @@ El informe permite consultar:
 
 Se verificaron identificadores duplicados, fechas de ingreso y baja, asignación de áreas, asociación de movimientos con empleados y validez de los tipos de movimiento. Los controles realizados no detectaron inconsistencias.
 
+## Conclusiones
+
+- La dotación aumentó de 223 a 268 empleados entre enero de 2025 y diciembre de 2026, un crecimiento del 20,18 %.
+- Operaciones concentra la mayor cantidad de empleados activos, con 74 personas (27,61 %).
+- Durante 2026 se registraron más altas que bajas: 71 ingresos y 43 egresos.
+- La tasa de rotación pasó del 19,40 % en 2025 al 16,79 % en 2026, una disminución de 2,61 puntos porcentuales.
+
 ## Datos del proyecto
 
 La empresa y todos los registros utilizados son ficticios. El proyecto tiene fines demostrativos y no contiene información personal real.
