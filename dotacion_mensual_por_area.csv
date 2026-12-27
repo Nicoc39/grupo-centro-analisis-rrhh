@@ -1,0 +1,169 @@
+﻿periodo,id_area,nombre_area,dotacion_fin_mes
+2025-01,AR01,Administración,31
+2025-01,AR02,Recursos Humanos,9
+2025-01,AR03,Ventas,50
+2025-01,AR04,Logística,50
+2025-01,AR05,Operaciones,51
+2025-01,AR06,Finanzas,18
+2025-01,AR07,Sistemas,14
+2025-02,AR01,Administración,31
+2025-02,AR02,Recursos Humanos,9
+2025-02,AR03,Ventas,51
+2025-02,AR04,Logística,50
+2025-02,AR05,Operaciones,52
+2025-02,AR06,Finanzas,18
+2025-02,AR07,Sistemas,14
+2025-03,AR01,Administración,32
+2025-03,AR02,Recursos Humanos,9
+2025-03,AR03,Ventas,50
+2025-03,AR04,Logística,50
+2025-03,AR05,Operaciones,55
+2025-03,AR06,Finanzas,18
+2025-03,AR07,Sistemas,14
+2025-04,AR01,Administración,34
+2025-04,AR02,Recursos Humanos,10
+2025-04,AR03,Ventas,49
+2025-04,AR04,Logística,49
+2025-04,AR05,Operaciones,56
+2025-04,AR06,Finanzas,19
+2025-04,AR07,Sistemas,14
+2025-05,AR01,Administración,34
+2025-05,AR02,Recursos Humanos,11
+2025-05,AR03,Ventas,49
+2025-05,AR04,Logística,49
+2025-05,AR05,Operaciones,58
+2025-05,AR06,Finanzas,19
+2025-05,AR07,Sistemas,14
+2025-06,AR01,Administración,34
+2025-06,AR02,Recursos Humanos,11
+2025-06,AR03,Ventas,49
+2025-06,AR04,Logística,48
+2025-06,AR05,Operaciones,59
+2025-06,AR06,Finanzas,19
+2025-06,AR07,Sistemas,14
+2025-07,AR01,Administración,33
+2025-07,AR02,Recursos Humanos,11
+2025-07,AR03,Ventas,50
+2025-07,AR04,Logística,46
+2025-07,AR05,Operaciones,61
+2025-07,AR06,Finanzas,18
+2025-07,AR07,Sistemas,13
+2025-08,AR01,Administración,35
+2025-08,AR02,Recursos Humanos,11
+2025-08,AR03,Ventas,51
+2025-08,AR04,Logística,46
+2025-08,AR05,Operaciones,61
+2025-08,AR06,Finanzas,17
+2025-08,AR07,Sistemas,14
+2025-09,AR01,Administración,34
+2025-09,AR02,Recursos Humanos,12
+2025-09,AR03,Ventas,49
+2025-09,AR04,Logística,45
+2025-09,AR05,Operaciones,62
+2025-09,AR06,Finanzas,17
+2025-09,AR07,Sistemas,15
+2025-10,AR01,Administración,34
+2025-10,AR02,Recursos Humanos,12
+2025-10,AR03,Ventas,48
+2025-10,AR04,Logística,47
+2025-10,AR05,Operaciones,61
+2025-10,AR06,Finanzas,17
+2025-10,AR07,Sistemas,14
+2025-11,AR01,Administración,33
+2025-11,AR02,Recursos Humanos,14
+2025-11,AR03,Ventas,48
+2025-11,AR04,Logística,46
+2025-11,AR05,Operaciones,63
+2025-11,AR06,Finanzas,17
+2025-11,AR07,Sistemas,13
+2025-12,AR01,Administración,34
+2025-12,AR02,Recursos Humanos,15
+2025-12,AR03,Ventas,50
+2025-12,AR04,Logística,46
+2025-12,AR05,Operaciones,63
+2025-12,AR06,Finanzas,18
+2025-12,AR07,Sistemas,14
+2026-01,AR01,Administración,34
+2026-01,AR02,Recursos Humanos,15
+2026-01,AR03,Ventas,51
+2026-01,AR04,Logística,47
+2026-01,AR05,Operaciones,64
+2026-01,AR06,Finanzas,17
+2026-01,AR07,Sistemas,14
+2026-02,AR01,Administración,33
+2026-02,AR02,Recursos Humanos,15
+2026-02,AR03,Ventas,50
+2026-02,AR04,Logística,48
+2026-02,AR05,Operaciones,63
+2026-02,AR06,Finanzas,18
+2026-02,AR07,Sistemas,13
+2026-03,AR01,Administración,35
+2026-03,AR02,Recursos Humanos,15
+2026-03,AR03,Ventas,48
+2026-03,AR04,Logística,48
+2026-03,AR05,Operaciones,66
+2026-03,AR06,Finanzas,19
+2026-03,AR07,Sistemas,13
+2026-04,AR01,Administración,37
+2026-04,AR02,Recursos Humanos,15
+2026-04,AR03,Ventas,48
+2026-04,AR04,Logística,49
+2026-04,AR05,Operaciones,68
+2026-04,AR06,Finanzas,19
+2026-04,AR07,Sistemas,13
+2026-05,AR01,Administración,37
+2026-05,AR02,Recursos Humanos,16
+2026-05,AR03,Ventas,50
+2026-05,AR04,Logística,48
+2026-05,AR05,Operaciones,70
+2026-05,AR06,Finanzas,19
+2026-05,AR07,Sistemas,15
+2026-06,AR01,Administración,38
+2026-06,AR02,Recursos Humanos,16
+2026-06,AR03,Ventas,50
+2026-06,AR04,Logística,49
+2026-06,AR05,Operaciones,71
+2026-06,AR06,Finanzas,19
+2026-06,AR07,Sistemas,16
+2026-07,AR01,Administración,38
+2026-07,AR02,Recursos Humanos,16
+2026-07,AR03,Ventas,49
+2026-07,AR04,Logística,49
+2026-07,AR05,Operaciones,71
+2026-07,AR06,Finanzas,20
+2026-07,AR07,Sistemas,16
+2026-08,AR01,Administración,39
+2026-08,AR02,Recursos Humanos,16
+2026-08,AR03,Ventas,50
+2026-08,AR04,Logística,50
+2026-08,AR05,Operaciones,72
+2026-08,AR06,Finanzas,20
+2026-08,AR07,Sistemas,18
+2026-09,AR01,Administración,40
+2026-09,AR02,Recursos Humanos,17
+2026-09,AR03,Ventas,49
+2026-09,AR04,Logística,50
+2026-09,AR05,Operaciones,71
+2026-09,AR06,Finanzas,19
+2026-09,AR07,Sistemas,17
+2026-10,AR01,Administración,40
+2026-10,AR02,Recursos Humanos,17
+2026-10,AR03,Ventas,48
+2026-10,AR04,Logística,50
+2026-10,AR05,Operaciones,73
+2026-10,AR06,Finanzas,19
+2026-10,AR07,Sistemas,17
+2026-11,AR01,Administración,41
+2026-11,AR02,Recursos Humanos,17
+2026-11,AR03,Ventas,49
+2026-11,AR04,Logística,49
+2026-11,AR05,Operaciones,74
+2026-11,AR06,Finanzas,20
+2026-11,AR07,Sistemas,16
+2026-12,AR01,Administración,39
+2026-12,AR02,Recursos Humanos,18
+2026-12,AR03,Ventas,51
+2026-12,AR04,Logística,51
+2026-12,AR05,Operaciones,74
+2026-12,AR06,Finanzas,19
+2026-12,AR07,Sistemas,16

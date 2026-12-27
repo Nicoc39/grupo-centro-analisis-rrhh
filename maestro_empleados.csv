@@ -1,0 +1,357 @@
+﻿id_empleado,nombre,apellido,id_area,puesto,fecha_ingreso,tipo_contrato,sede,fecha_baja,motivo_baja,estado_al_2026_12_31
+EMP0001,Camila,Benítez,AR04,Operario de depósito,2018-01-25,Tiempo indeterminado,San Francisco,,,Activo
+EMP0002,Gonzalo,Funes,AR04,Coordinador de distribución,2024-04-06,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0003,Bruno,Romero,AR05,Técnico operativo,2024-06-03,Tiempo indeterminado,San Francisco,,,Activo
+EMP0004,Catalina,Herrera,AR02,Generalista de RRHH,2024-06-08,Tiempo indeterminado,San Francisco,,,Activo
+EMP0005,Diego,Funes,AR06,Auxiliar de pagos,2022-01-03,Tiempo indeterminado,San Francisco,,,Activo
+EMP0006,Franco,Castro,AR02,Generalista de RRHH,2017-05-02,Plazo fijo,Villa María,,,Activo
+EMP0007,Joaquín,García,AR05,Técnico operativo,2022-07-08,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0008,Carolina,Ibarra,AR03,Supervisor comercial,2024-11-16,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0009,Santiago,López,AR07,Analista de sistemas,2017-02-22,Tiempo indeterminado,Las Varillas,2025-10-23,Renuncia,Inactivo
+EMP0010,Florencia,Aguirre,AR06,Auxiliar de pagos,2017-12-13,Tiempo indeterminado,Villa María,,,Activo
+EMP0011,Martín,Castro,AR03,Ejecutivo comercial,2023-12-27,Tiempo indeterminado,San Francisco,2026-01-16,Jubilación,Inactivo
+EMP0012,Benjamín,Cabrera,AR05,Supervisor de operaciones,2018-06-01,Plazo fijo,Las Varillas,,,Activo
+EMP0013,Lucía,Álvarez,AR04,Operario de depósito,2024-06-21,Tiempo indeterminado,Las Varillas,2025-04-06,Renuncia,Inactivo
+EMP0014,Mateo,Benítez,AR05,Analista de operaciones,2022-06-24,Tiempo indeterminado,San Francisco,2025-10-03,Finalización de contrato,Inactivo
+EMP0015,Pablo,Suárez,AR04,Coordinador de distribución,2023-10-05,Tiempo indeterminado,Las Varillas,2025-04-18,Finalización de contrato,Inactivo
+EMP0016,Federico,Fernández,AR04,Coordinador de distribución,2023-04-16,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0017,Joaquín,Martínez,AR01,Coordinador administrativo,2020-02-03,Plazo fijo,San Francisco,,,Activo
+EMP0018,Milagros,Funes,AR03,Representante de ventas,2018-12-18,Tiempo indeterminado,San Francisco,,,Activo
+EMP0019,Santiago,Fernández,AR03,Supervisor comercial,2018-05-08,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0020,Benjamín,Sánchez,AR02,Asistente de selección,2022-11-10,Plazo fijo,Villa María,,,Activo
+EMP0021,Camila,Romero,AR01,Auxiliar administrativo,2023-03-11,Plazo fijo,Córdoba,,,Activo
+EMP0022,Florencia,Medina,AR03,Representante de ventas,2023-08-21,Plazo fijo,Las Varillas,2026-06-16,Renuncia,Inactivo
+EMP0023,Micaela,Ibarra,AR04,Operario de depósito,2022-03-13,Plazo fijo,Las Varillas,,,Activo
+EMP0024,Federico,Ibarra,AR07,Analista de sistemas,2024-09-12,Plazo fijo,Las Varillas,,,Activo
+EMP0025,Micaela,Martínez,AR05,Analista de operaciones,2019-12-07,Tiempo indeterminado,San Francisco,2025-08-15,Finalización de contrato,Inactivo
+EMP0026,Franco,Sánchez,AR05,Supervisor de operaciones,2024-07-12,Tiempo indeterminado,San Francisco,,,Activo
+EMP0027,Federico,Ríos,AR05,Supervisor de operaciones,2021-09-08,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0028,Facundo,Martínez,AR05,Supervisor de operaciones,2017-09-04,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0029,Mateo,Pérez,AR01,Coordinador administrativo,2020-06-05,Tiempo indeterminado,Villa María,,,Activo
+EMP0030,Bruno,Díaz,AR04,Coordinador de distribución,2022-08-13,Tiempo indeterminado,Villa María,2026-05-29,Finalización de contrato,Inactivo
+EMP0031,Carolina,García,AR03,Supervisor comercial,2023-08-18,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0032,Sofía,Molina,AR07,Analista de sistemas,2018-08-26,Tiempo indeterminado,Las Varillas,2025-06-18,Finalización de contrato,Inactivo
+EMP0033,Facundo,Sosa,AR04,Coordinador de distribución,2018-04-07,Tiempo indeterminado,Villa María,,,Activo
+EMP0034,Nicolás,Romero,AR05,Analista de operaciones,2017-09-13,Tiempo indeterminado,San Francisco,,,Activo
+EMP0035,Mariana,Ibarra,AR03,Representante de ventas,2021-08-06,Tiempo indeterminado,Córdoba,,,Activo
+EMP0036,Carolina,Torres,AR04,Operario de depósito,2019-08-19,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0037,Victoria,Medina,AR01,Auxiliar administrativo,2017-07-14,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0038,Catalina,Torres,AR05,Analista de operaciones,2019-01-09,Tiempo indeterminado,San Francisco,,,Activo
+EMP0039,Santiago,Cabrera,AR03,Supervisor comercial,2018-11-27,Tiempo indeterminado,Las Varillas,2025-06-10,Renuncia,Inactivo
+EMP0040,Pablo,Pérez,AR01,Analista administrativo,2024-11-07,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0041,Agustina,García,AR03,Ejecutivo comercial,2017-07-05,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0042,Carolina,Romero,AR05,Supervisor de operaciones,2021-04-05,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0043,Carolina,Romero,AR03,Supervisor comercial,2021-12-18,Tiempo indeterminado,Córdoba,2025-04-26,Finalización de contrato,Inactivo
+EMP0044,Milagros,Funes,AR01,Analista administrativo,2021-02-21,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0045,Gonzalo,Gómez,AR06,Analista contable,2019-11-09,Tiempo indeterminado,San Francisco,,,Activo
+EMP0046,Gonzalo,Torres,AR01,Coordinador administrativo,2022-12-21,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0047,Mariana,Silva,AR01,Auxiliar administrativo,2018-01-07,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0048,Diego,Torres,AR03,Representante de ventas,2022-06-21,Plazo fijo,Córdoba,,,Activo
+EMP0049,Florencia,Navarro,AR05,Técnico operativo,2021-08-25,Plazo fijo,Las Varillas,,,Activo
+EMP0050,Leandro,Ruiz,AR05,Supervisor de operaciones,2020-07-10,Tiempo indeterminado,Villa María,2026-06-04,Renuncia,Inactivo
+EMP0051,Sofía,Medina,AR06,Analista contable,2017-04-02,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0052,Mateo,Silva,AR06,Auxiliar de pagos,2018-09-24,Plazo fijo,Córdoba,,,Activo
+EMP0053,Victoria,Martínez,AR04,Analista de logística,2017-01-25,Tiempo indeterminado,Las Varillas,2025-08-01,Jubilación,Inactivo
+EMP0054,Lucía,Cabrera,AR05,Supervisor de operaciones,2017-04-04,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0055,Victoria,Ibarra,AR05,Técnico operativo,2021-11-23,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0056,Santiago,Torres,AR05,Técnico operativo,2017-05-08,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0057,Leandro,Díaz,AR03,Ejecutivo comercial,2017-07-17,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0058,Camila,Navarro,AR07,Administrador de infraestructura,2024-02-24,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0059,Florencia,Pérez,AR05,Técnico operativo,2022-02-10,Tiempo indeterminado,Las Varillas,2026-02-19,Renuncia,Inactivo
+EMP0060,Benjamín,Sánchez,AR01,Auxiliar administrativo,2018-10-27,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0061,Victoria,Navarro,AR02,Analista de personal,2017-12-26,Tiempo indeterminado,San Francisco,,,Activo
+EMP0062,Camila,Ibarra,AR07,Soporte técnico,2022-07-07,Tiempo indeterminado,San Francisco,,,Activo
+EMP0063,Federico,Cabrera,AR02,Generalista de RRHH,2021-06-13,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0064,Joaquín,Rodríguez,AR06,Analista de cobranzas,2018-04-16,Tiempo indeterminado,Las Varillas,2025-08-09,Renuncia,Inactivo
+EMP0065,Catalina,Sosa,AR05,Técnico operativo,2021-02-27,Tiempo indeterminado,San Francisco,,,Activo
+EMP0066,Rocío,Romero,AR01,Coordinador administrativo,2022-10-21,Tiempo indeterminado,San Francisco,,,Activo
+EMP0067,Rocío,Cabrera,AR04,Operario de depósito,2021-06-25,Tiempo indeterminado,Córdoba,,,Activo
+EMP0068,Victoria,Aguirre,AR05,Supervisor de operaciones,2021-05-10,Tiempo indeterminado,Las Varillas,2025-01-25,Finalización de contrato,Inactivo
+EMP0069,Benjamín,Suárez,AR03,Supervisor comercial,2024-01-04,Tiempo indeterminado,San Francisco,,,Activo
+EMP0070,Tomás,Navarro,AR05,Técnico operativo,2017-03-16,Tiempo indeterminado,Córdoba,,,Activo
+EMP0071,Paula,Sosa,AR04,Coordinador de distribución,2017-09-07,Tiempo indeterminado,San Francisco,,,Activo
+EMP0072,Martín,Romero,AR03,Supervisor comercial,2019-08-06,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0073,Florencia,Aguirre,AR03,Representante de ventas,2023-05-02,Tiempo indeterminado,San Francisco,,,Activo
+EMP0074,Lucía,Gómez,AR07,Analista de sistemas,2021-05-08,Tiempo indeterminado,Córdoba,,,Activo
+EMP0075,Sofía,Navarro,AR07,Analista de sistemas,2019-10-18,Plazo fijo,San Francisco,,,Activo
+EMP0076,Carolina,Acosta,AR05,Técnico operativo,2017-09-20,Plazo fijo,San Francisco,,,Activo
+EMP0077,Joaquín,Álvarez,AR03,Supervisor comercial,2017-06-26,Tiempo indeterminado,Villa María,,,Activo
+EMP0078,Diego,Ponce,AR05,Técnico operativo,2018-07-13,Tiempo indeterminado,San Francisco,,,Activo
+EMP0079,Sofía,Silva,AR03,Representante de ventas,2020-11-25,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0080,Julieta,Suárez,AR03,Ejecutivo comercial,2023-03-16,Tiempo indeterminado,Córdoba,2025-09-03,Renuncia,Inactivo
+EMP0081,Bruno,Silva,AR03,Ejecutivo comercial,2023-10-02,Tiempo indeterminado,Córdoba,,,Activo
+EMP0082,Pablo,Silva,AR02,Generalista de RRHH,2019-03-13,Tiempo indeterminado,Villa María,,,Activo
+EMP0083,Facundo,Ponce,AR03,Supervisor comercial,2022-01-14,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0084,Mariana,Aguirre,AR04,Coordinador de distribución,2017-05-21,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0085,Franco,Rodríguez,AR01,Analista administrativo,2023-09-01,Tiempo indeterminado,Villa María,,,Activo
+EMP0086,Gonzalo,Ponce,AR03,Ejecutivo comercial,2022-09-12,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0087,Valentina,Sánchez,AR04,Analista de logística,2023-01-12,Plazo fijo,San Francisco,,,Activo
+EMP0088,Carolina,Ríos,AR01,Analista administrativo,2024-06-22,Tiempo indeterminado,Córdoba,,,Activo
+EMP0089,Micaela,Benítez,AR01,Analista administrativo,2021-12-10,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0090,Leandro,García,AR04,Coordinador de distribución,2019-11-01,Plazo fijo,San Francisco,,,Activo
+EMP0091,Milagros,Castro,AR05,Supervisor de operaciones,2021-08-12,Plazo fijo,Villa María,2026-03-27,Finalización de contrato,Inactivo
+EMP0092,Rocío,Cabrera,AR01,Analista administrativo,2021-11-04,Plazo fijo,Córdoba,2025-10-21,Renuncia,Inactivo
+EMP0093,Julieta,Cabrera,AR03,Representante de ventas,2020-05-19,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0094,Florencia,Ríos,AR04,Coordinador de distribución,2023-06-08,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0095,Joaquín,Herrera,AR05,Supervisor de operaciones,2017-01-22,Tiempo indeterminado,Villa María,,,Activo
+EMP0096,Santiago,Vega,AR06,Analista de cobranzas,2024-08-01,Tiempo indeterminado,Córdoba,2026-09-25,Renuncia,Inactivo
+EMP0097,Tomás,Fernández,AR05,Analista de operaciones,2019-11-08,Tiempo indeterminado,San Francisco,,,Activo
+EMP0098,Nicolás,López,AR05,Analista de operaciones,2017-02-18,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0099,Valentina,López,AR05,Analista de operaciones,2021-12-13,Tiempo indeterminado,Las Varillas,2025-10-27,Finalización de contrato,Inactivo
+EMP0100,Federico,Ibarra,AR05,Técnico operativo,2023-09-12,Tiempo indeterminado,Villa María,,,Activo
+EMP0101,Benjamín,Silva,AR06,Analista contable,2017-08-02,Tiempo indeterminado,Las Varillas,2025-07-30,Finalización de contrato,Inactivo
+EMP0102,Martín,Herrera,AR03,Supervisor comercial,2020-07-04,Tiempo indeterminado,San Francisco,2025-06-17,Jubilación,Inactivo
+EMP0103,Rocío,Fernández,AR05,Supervisor de operaciones,2022-04-26,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0104,Sofía,Castro,AR06,Auxiliar de pagos,2022-03-13,Tiempo indeterminado,San Francisco,2026-12-14,Renuncia,Inactivo
+EMP0105,Facundo,Ruiz,AR03,Representante de ventas,2024-12-07,Tiempo indeterminado,Las Varillas,2026-03-09,Finalización de contrato,Inactivo
+EMP0106,Florencia,Ríos,AR03,Supervisor comercial,2018-03-19,Tiempo indeterminado,Villa María,,,Activo
+EMP0107,Nicolás,Torres,AR04,Analista de logística,2019-08-06,Tiempo indeterminado,Las Varillas,2025-09-17,Reestructuración,Inactivo
+EMP0108,Gonzalo,Álvarez,AR05,Analista de operaciones,2018-04-02,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0109,Carolina,Herrera,AR04,Analista de logística,2021-06-22,Tiempo indeterminado,Las Varillas,2026-11-22,Renuncia,Inactivo
+EMP0110,Mariana,Vega,AR05,Técnico operativo,2018-03-01,Tiempo indeterminado,Córdoba,,,Activo
+EMP0111,Agustina,Molina,AR05,Supervisor de operaciones,2020-11-27,Plazo fijo,Las Varillas,2025-12-09,Jubilación,Inactivo
+EMP0112,Nicolás,Sosa,AR04,Analista de logística,2021-06-27,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0113,Lucía,Molina,AR03,Representante de ventas,2020-08-12,Tiempo indeterminado,San Francisco,2026-10-20,Renuncia,Inactivo
+EMP0114,Santiago,Herrera,AR06,Analista de cobranzas,2023-02-25,Tiempo indeterminado,San Francisco,,,Activo
+EMP0115,Santiago,Aguirre,AR01,Analista administrativo,2020-01-24,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0116,Carolina,Díaz,AR03,Supervisor comercial,2019-02-10,Plazo fijo,Córdoba,,,Activo
+EMP0117,Mariana,Pérez,AR03,Ejecutivo comercial,2023-05-24,Plazo fijo,Las Varillas,,,Activo
+EMP0118,Agustina,Ruiz,AR07,Soporte técnico,2021-06-14,Tiempo indeterminado,Las Varillas,2025-03-09,Jubilación,Inactivo
+EMP0119,Catalina,Torres,AR04,Operario de depósito,2023-11-12,Tiempo indeterminado,Las Varillas,2025-06-11,Renuncia,Inactivo
+EMP0120,Paula,Herrera,AR06,Analista de cobranzas,2021-01-18,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0121,Valentina,Fernández,AR01,Coordinador administrativo,2024-04-17,Tiempo indeterminado,Villa María,2025-01-04,Renuncia,Inactivo
+EMP0122,Diego,Rodríguez,AR05,Técnico operativo,2018-04-01,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0123,Facundo,Fernández,AR01,Auxiliar administrativo,2024-12-18,Tiempo indeterminado,Villa María,2026-12-10,Renuncia,Inactivo
+EMP0124,Leandro,Acosta,AR02,Analista de personal,2018-11-08,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0125,Leandro,Molina,AR01,Coordinador administrativo,2020-07-15,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0126,Santiago,Funes,AR05,Analista de operaciones,2020-03-04,Tiempo indeterminado,San Francisco,,,Activo
+EMP0127,Bruno,Sosa,AR03,Representante de ventas,2018-07-04,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0128,Nicolás,Navarro,AR04,Operario de depósito,2023-04-06,Plazo fijo,San Francisco,2025-07-03,Renuncia,Inactivo
+EMP0129,Joaquín,Ríos,AR05,Analista de operaciones,2017-01-11,Plazo fijo,Las Varillas,2025-05-31,Jubilación,Inactivo
+EMP0130,Lucía,Suárez,AR04,Analista de logística,2020-11-02,Tiempo indeterminado,Córdoba,2025-11-21,Finalización de contrato,Inactivo
+EMP0131,Lucía,Medina,AR05,Técnico operativo,2023-02-12,Tiempo indeterminado,Las Varillas,2026-08-09,Finalización de contrato,Inactivo
+EMP0132,Sofía,Cabrera,AR01,Coordinador administrativo,2020-01-06,Tiempo indeterminado,Córdoba,2026-12-01,Renuncia,Inactivo
+EMP0133,Santiago,Cabrera,AR04,Coordinador de distribución,2023-11-21,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0134,Joaquín,Navarro,AR03,Representante de ventas,2024-10-17,Tiempo indeterminado,Villa María,,,Activo
+EMP0135,Benjamín,Ibarra,AR04,Coordinador de distribución,2023-03-04,Tiempo indeterminado,San Francisco,,,Activo
+EMP0136,Victoria,Rodríguez,AR04,Operario de depósito,2023-03-21,Tiempo indeterminado,Córdoba,,,Activo
+EMP0137,Catalina,Sánchez,AR05,Técnico operativo,2019-06-27,Plazo fijo,Las Varillas,,,Activo
+EMP0138,Mariana,Silva,AR04,Analista de logística,2019-08-09,Tiempo indeterminado,Villa María,2025-07-16,Finalización de contrato,Inactivo
+EMP0139,Bruno,Navarro,AR05,Técnico operativo,2024-06-08,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0140,Camila,Sánchez,AR03,Supervisor comercial,2019-10-14,Tiempo indeterminado,San Francisco,2025-04-09,Renuncia,Inactivo
+EMP0141,Lucía,Martínez,AR04,Analista de logística,2022-12-12,Tiempo indeterminado,San Francisco,,,Activo
+EMP0142,Leandro,Pérez,AR01,Analista administrativo,2024-02-01,Tiempo indeterminado,Las Varillas,2025-11-30,Finalización de contrato,Inactivo
+EMP0143,Diego,Acosta,AR04,Analista de logística,2024-09-11,Plazo fijo,Las Varillas,,,Activo
+EMP0144,Florencia,Benítez,AR05,Analista de operaciones,2018-06-16,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0145,Camila,Rodríguez,AR05,Técnico operativo,2021-12-25,Tiempo indeterminado,San Francisco,,,Activo
+EMP0146,Valentina,Suárez,AR04,Operario de depósito,2021-04-12,Tiempo indeterminado,Villa María,2025-02-02,Finalización de contrato,Inactivo
+EMP0147,Federico,Sánchez,AR03,Ejecutivo comercial,2023-08-11,Tiempo indeterminado,Las Varillas,2025-11-10,Renuncia,Inactivo
+EMP0148,Valentina,Funes,AR01,Coordinador administrativo,2021-10-18,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0149,Mariana,Funes,AR01,Analista administrativo,2024-06-10,Tiempo indeterminado,Córdoba,,,Activo
+EMP0150,Mariana,Medina,AR07,Soporte técnico,2023-11-12,Tiempo indeterminado,Córdoba,2025-11-08,Renuncia,Inactivo
+EMP0151,Rocío,Castro,AR07,Administrador de infraestructura,2024-10-11,Tiempo indeterminado,San Francisco,,,Activo
+EMP0152,Rocío,Benítez,AR03,Representante de ventas,2020-05-03,Tiempo indeterminado,San Francisco,,,Activo
+EMP0153,Benjamín,Navarro,AR05,Analista de operaciones,2022-10-27,Tiempo indeterminado,Villa María,2025-02-19,Jubilación,Inactivo
+EMP0154,Micaela,Díaz,AR03,Supervisor comercial,2024-03-13,Tiempo indeterminado,San Francisco,2026-07-04,Renuncia,Inactivo
+EMP0155,Lucía,Ponce,AR06,Analista contable,2019-11-13,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0156,Federico,Cabrera,AR04,Analista de logística,2020-12-02,Tiempo indeterminado,Córdoba,,,Activo
+EMP0157,Joaquín,Pérez,AR04,Operario de depósito,2019-12-20,Tiempo indeterminado,San Francisco,,,Activo
+EMP0158,Mateo,Acosta,AR07,Administrador de infraestructura,2021-12-19,Tiempo indeterminado,Las Varillas,2025-07-11,Renuncia,Inactivo
+EMP0159,Bruno,Molina,AR01,Analista administrativo,2017-12-12,Tiempo indeterminado,San Francisco,,,Activo
+EMP0160,Joaquín,García,AR03,Ejecutivo comercial,2017-04-22,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0161,Micaela,Suárez,AR06,Analista contable,2022-08-01,Tiempo indeterminado,Villa María,,,Activo
+EMP0162,Agustina,Ruiz,AR03,Supervisor comercial,2020-07-03,Tiempo indeterminado,Córdoba,,,Activo
+EMP0163,Pablo,Vega,AR03,Supervisor comercial,2022-09-20,Plazo fijo,San Francisco,,,Activo
+EMP0164,Martín,Medina,AR03,Representante de ventas,2017-03-24,Tiempo indeterminado,Las Varillas,2025-10-31,Renuncia,Inactivo
+EMP0165,Pablo,Cabrera,AR05,Analista de operaciones,2020-01-19,Tiempo indeterminado,Córdoba,,,Activo
+EMP0166,Lucía,Vega,AR03,Supervisor comercial,2022-03-17,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0167,Leandro,Álvarez,AR01,Auxiliar administrativo,2021-01-14,Tiempo indeterminado,Villa María,,,Activo
+EMP0168,Martín,Molina,AR05,Técnico operativo,2018-11-11,Tiempo indeterminado,Las Varillas,2026-01-17,Jubilación,Inactivo
+EMP0169,Valentina,Herrera,AR03,Supervisor comercial,2019-06-25,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0170,Sofía,Castro,AR03,Representante de ventas,2017-09-09,Tiempo indeterminado,San Francisco,2025-03-30,Jubilación,Inactivo
+EMP0171,Florencia,Sánchez,AR06,Analista contable,2020-02-27,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0172,Julieta,Ruiz,AR03,Representante de ventas,2019-02-04,Tiempo indeterminado,Las Varillas,2026-04-25,Reestructuración,Inactivo
+EMP0173,Victoria,Silva,AR04,Analista de logística,2020-05-08,Tiempo indeterminado,Villa María,,,Activo
+EMP0174,Lucía,Herrera,AR05,Supervisor de operaciones,2019-08-13,Tiempo indeterminado,Villa María,2025-09-01,Renuncia,Inactivo
+EMP0175,Lucía,Martínez,AR04,Operario de depósito,2022-06-04,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0176,Mariana,Acosta,AR02,Asistente de selección,2020-04-27,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0177,Gonzalo,Silva,AR01,Auxiliar administrativo,2020-02-23,Tiempo indeterminado,Villa María,2025-07-12,Finalización de contrato,Inactivo
+EMP0178,Florencia,Cabrera,AR04,Analista de logística,2023-08-02,Tiempo indeterminado,San Francisco,,,Activo
+EMP0179,Julieta,Silva,AR04,Coordinador de distribución,2021-04-17,Plazo fijo,Villa María,2025-06-03,Reestructuración,Inactivo
+EMP0180,Tomás,Acosta,AR04,Analista de logística,2021-09-06,Tiempo indeterminado,Villa María,,,Activo
+EMP0181,Nicolás,Sánchez,AR04,Analista de logística,2022-05-17,Tiempo indeterminado,Villa María,2026-11-17,Renuncia,Inactivo
+EMP0182,Tomás,Vega,AR01,Coordinador administrativo,2022-06-27,Tiempo indeterminado,San Francisco,2025-09-05,Reestructuración,Inactivo
+EMP0183,Leandro,Sánchez,AR01,Analista administrativo,2023-01-14,Tiempo indeterminado,Las Varillas,2026-02-23,Jubilación,Inactivo
+EMP0184,Joaquín,Navarro,AR04,Operario de depósito,2018-06-01,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0185,Lucía,Silva,AR04,Analista de logística,2018-02-27,Tiempo indeterminado,Villa María,,,Activo
+EMP0186,Rocío,García,AR02,Analista de personal,2022-12-07,Tiempo indeterminado,Villa María,2026-12-11,Finalización de contrato,Inactivo
+EMP0187,Facundo,Vega,AR03,Supervisor comercial,2024-08-23,Tiempo indeterminado,Villa María,2026-03-19,Renuncia,Inactivo
+EMP0188,Micaela,Fernández,AR07,Administrador de infraestructura,2017-04-04,Tiempo indeterminado,San Francisco,,,Activo
+EMP0189,Micaela,Acosta,AR04,Analista de logística,2017-02-01,Plazo fijo,San Francisco,,,Activo
+EMP0190,Carolina,Rodríguez,AR07,Soporte técnico,2017-02-02,Tiempo indeterminado,Las Varillas,2026-02-10,Renuncia,Inactivo
+EMP0191,Leandro,Ríos,AR04,Operario de depósito,2019-08-23,Tiempo indeterminado,Villa María,,,Activo
+EMP0192,Santiago,Ibarra,AR04,Coordinador de distribución,2023-04-26,Tiempo indeterminado,Córdoba,,,Activo
+EMP0193,Florencia,Funes,AR06,Analista contable,2023-06-04,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0194,Valentina,Álvarez,AR05,Supervisor de operaciones,2023-10-06,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0195,Facundo,Fernández,AR01,Auxiliar administrativo,2024-02-14,Tiempo indeterminado,Córdoba,2026-10-09,Reestructuración,Inactivo
+EMP0196,Bruno,Romero,AR03,Ejecutivo comercial,2024-06-26,Tiempo indeterminado,Las Varillas,2025-09-22,Renuncia,Inactivo
+EMP0197,Milagros,Castro,AR04,Analista de logística,2020-04-10,Tiempo indeterminado,Córdoba,,,Activo
+EMP0198,Rocío,Molina,AR05,Analista de operaciones,2021-05-02,Tiempo indeterminado,San Francisco,,,Activo
+EMP0199,Paula,Silva,AR01,Auxiliar administrativo,2017-03-17,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0200,Valentina,Medina,AR05,Supervisor de operaciones,2022-08-02,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0201,Rocío,Molina,AR01,Auxiliar administrativo,2022-12-14,Tiempo indeterminado,Villa María,,,Activo
+EMP0202,Pablo,Ruiz,AR01,Analista administrativo,2017-04-16,Tiempo indeterminado,Las Varillas,2025-05-30,Finalización de contrato,Inactivo
+EMP0203,Santiago,López,AR04,Operario de depósito,2023-11-25,Tiempo indeterminado,San Francisco,,,Activo
+EMP0204,Federico,Funes,AR05,Analista de operaciones,2018-10-23,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0205,Franco,Díaz,AR03,Ejecutivo comercial,2022-02-14,Plazo fijo,Las Varillas,,,Activo
+EMP0206,Santiago,Benítez,AR05,Técnico operativo,2017-05-18,Tiempo indeterminado,San Francisco,,,Activo
+EMP0207,Valentina,Álvarez,AR04,Operario de depósito,2021-06-01,Tiempo indeterminado,San Francisco,,,Activo
+EMP0208,Bruno,Ponce,AR06,Auxiliar de pagos,2017-07-22,Tiempo indeterminado,Villa María,2025-07-13,Renuncia,Inactivo
+EMP0209,Pablo,Aguirre,AR01,Coordinador administrativo,2019-04-14,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0210,Bruno,Díaz,AR03,Representante de ventas,2023-09-07,Tiempo indeterminado,San Francisco,,,Activo
+EMP0211,Bruno,Ríos,AR03,Ejecutivo comercial,2024-04-04,Tiempo indeterminado,Córdoba,2025-04-14,Reestructuración,Inactivo
+EMP0212,Camila,Aguirre,AR04,Coordinador de distribución,2023-10-17,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0213,Paula,Medina,AR06,Analista de cobranzas,2024-10-07,Tiempo indeterminado,Las Varillas,2026-01-10,Renuncia,Inactivo
+EMP0214,Diego,Pérez,AR03,Supervisor comercial,2020-04-16,Tiempo indeterminado,San Francisco,,,Activo
+EMP0215,Mateo,Ponce,AR07,Soporte técnico,2024-11-07,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0216,Milagros,Cabrera,AR05,Supervisor de operaciones,2019-12-07,Tiempo indeterminado,Córdoba,,,Activo
+EMP0217,Pablo,Martínez,AR05,Técnico operativo,2017-02-01,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0218,Milagros,Aguirre,AR04,Analista de logística,2017-08-19,Tiempo indeterminado,San Francisco,,,Activo
+EMP0219,Florencia,Navarro,AR04,Operario de depósito,2023-11-18,Tiempo indeterminado,Las Varillas,2026-03-29,Renuncia,Inactivo
+EMP0220,Tomás,Díaz,AR03,Representante de ventas,2022-04-22,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0221,Camila,Rodríguez,AR06,Auxiliar de pagos,2025-01-08,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0222,Julieta,Ruiz,AR04,Coordinador de distribución,2025-01-19,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0223,Leandro,Benítez,AR04,Coordinador de distribución,2025-01-03,Tiempo indeterminado,Villa María,,,Activo
+EMP0224,Camila,Ponce,AR03,Representante de ventas,2025-01-10,Tiempo indeterminado,Las Varillas,2026-07-07,Renuncia,Inactivo
+EMP0225,Santiago,García,AR05,Supervisor de operaciones,2025-01-13,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0226,Benjamín,Rodríguez,AR05,Supervisor de operaciones,2025-02-28,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0227,Santiago,Navarro,AR05,Técnico operativo,2025-02-09,Tiempo indeterminado,Villa María,,,Activo
+EMP0228,Facundo,Aguirre,AR04,Operario de depósito,2025-02-15,Plazo fijo,Villa María,,,Activo
+EMP0229,Catalina,Benítez,AR03,Supervisor comercial,2025-02-09,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0230,Micaela,Martínez,AR05,Técnico operativo,2025-03-03,Tiempo indeterminado,San Francisco,2025-05-10,Reestructuración,Inactivo
+EMP0231,Catalina,Ibarra,AR05,Técnico operativo,2025-03-01,Tiempo indeterminado,San Francisco,2026-02-09,Reestructuración,Inactivo
+EMP0232,Benjamín,Pérez,AR07,Analista de sistemas,2025-03-31,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0233,Camila,Romero,AR05,Técnico operativo,2025-03-12,Tiempo indeterminado,Las Varillas,2025-12-09,Renuncia,Inactivo
+EMP0234,Carolina,Herrera,AR01,Analista administrativo,2025-03-11,Tiempo indeterminado,San Francisco,,,Activo
+EMP0235,Milagros,Ponce,AR02,Generalista de RRHH,2025-04-23,Tiempo indeterminado,Villa María,,,Activo
+EMP0236,Tomás,Ruiz,AR06,Analista de cobranzas,2025-04-01,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0237,Micaela,Castro,AR05,Técnico operativo,2025-04-09,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0238,Paula,Benítez,AR01,Coordinador administrativo,2025-04-26,Tiempo indeterminado,Villa María,,,Activo
+EMP0239,Facundo,García,AR04,Operario de depósito,2025-04-03,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0240,Diego,Funes,AR01,Analista administrativo,2025-04-06,Tiempo indeterminado,San Francisco,,,Activo
+EMP0241,Pablo,Vega,AR03,Supervisor comercial,2025-04-26,Tiempo indeterminado,Las Varillas,2026-07-22,Finalización de contrato,Inactivo
+EMP0242,Sofía,Fernández,AR03,Ejecutivo comercial,2025-04-05,Plazo fijo,San Francisco,,,Activo
+EMP0243,Nicolás,Castro,AR05,Supervisor de operaciones,2025-05-29,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0244,Rocío,Funes,AR05,Técnico operativo,2025-05-25,Plazo fijo,San Francisco,,,Activo
+EMP0245,Agustina,Navarro,AR05,Técnico operativo,2025-05-17,Tiempo indeterminado,San Francisco,2026-07-28,Reestructuración,Inactivo
+EMP0246,Milagros,Romero,AR01,Coordinador administrativo,2025-05-27,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0247,Franco,Funes,AR05,Técnico operativo,2025-05-10,Tiempo indeterminado,Villa María,,,Activo
+EMP0248,Victoria,Gómez,AR02,Analista de personal,2025-05-18,Tiempo indeterminado,Villa María,,,Activo
+EMP0249,Mariana,Rodríguez,AR05,Analista de operaciones,2025-06-27,Tiempo indeterminado,San Francisco,,,Activo
+EMP0250,Mateo,Fernández,AR04,Coordinador de distribución,2025-06-02,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0251,Pablo,Díaz,AR03,Supervisor comercial,2025-06-15,Plazo fijo,Las Varillas,2026-05-16,Renuncia,Inactivo
+EMP0252,Leandro,Aguirre,AR07,Administrador de infraestructura,2025-06-05,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0253,Lucía,Álvarez,AR03,Representante de ventas,2025-06-23,Tiempo indeterminado,Córdoba,,,Activo
+EMP0254,Tomás,López,AR05,Supervisor de operaciones,2025-07-07,Tiempo indeterminado,Córdoba,,,Activo
+EMP0255,Mariana,Medina,AR05,Técnico operativo,2025-07-12,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0256,Joaquín,Molina,AR06,Analista de cobranzas,2025-07-13,Plazo fijo,Las Varillas,,,Activo
+EMP0257,Julieta,López,AR03,Supervisor comercial,2025-07-18,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0258,Mateo,García,AR07,Analista de sistemas,2025-08-05,Tiempo indeterminado,San Francisco,,,Activo
+EMP0259,Julieta,Sánchez,AR03,Supervisor comercial,2025-08-23,Tiempo indeterminado,San Francisco,,,Activo
+EMP0260,Florencia,Funes,AR05,Supervisor de operaciones,2025-08-26,Tiempo indeterminado,San Francisco,,,Activo
+EMP0261,Julieta,Vega,AR04,Analista de logística,2025-08-15,Plazo fijo,San Francisco,,,Activo
+EMP0262,Florencia,Díaz,AR01,Coordinador administrativo,2025-08-31,Tiempo indeterminado,Villa María,,,Activo
+EMP0263,Mariana,López,AR01,Analista administrativo,2025-08-02,Tiempo indeterminado,Córdoba,,,Activo
+EMP0264,Agustina,López,AR02,Asistente de selección,2025-09-22,Tiempo indeterminado,Córdoba,,,Activo
+EMP0265,Franco,Ibarra,AR05,Técnico operativo,2025-09-15,Tiempo indeterminado,Villa María,,,Activo
+EMP0266,Leandro,Vega,AR07,Administrador de infraestructura,2025-09-02,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0267,Julieta,Castro,AR05,Técnico operativo,2025-09-22,Tiempo indeterminado,San Francisco,,,Activo
+EMP0268,Mateo,Benítez,AR04,Analista de logística,2025-10-17,Tiempo indeterminado,San Francisco,,,Activo
+EMP0269,Tomás,Medina,AR05,Técnico operativo,2025-10-24,Tiempo indeterminado,San Francisco,,,Activo
+EMP0270,Nicolás,Gómez,AR04,Operario de depósito,2025-10-06,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0271,Catalina,Gómez,AR01,Coordinador administrativo,2025-10-24,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0272,Carolina,Sosa,AR02,Asistente de selección,2025-11-21,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0273,Micaela,Benítez,AR05,Analista de operaciones,2025-11-29,Tiempo indeterminado,Las Varillas,2026-02-19,Reestructuración,Inactivo
+EMP0274,Florencia,Martínez,AR02,Generalista de RRHH,2025-11-07,Tiempo indeterminado,San Francisco,,,Activo
+EMP0275,Mariana,Pérez,AR05,Técnico operativo,2025-11-19,Tiempo indeterminado,Villa María,2025-11-20,Finalización de contrato,Inactivo
+EMP0276,Mariana,Ríos,AR05,Supervisor de operaciones,2025-11-28,Tiempo indeterminado,Córdoba,,,Activo
+EMP0277,Pablo,Sánchez,AR03,Ejecutivo comercial,2025-11-07,Tiempo indeterminado,Villa María,,,Activo
+EMP0278,Agustina,Fernández,AR02,Generalista de RRHH,2025-12-17,Plazo fijo,Las Varillas,,,Activo
+EMP0279,Agustina,Castro,AR05,Supervisor de operaciones,2025-12-03,Tiempo indeterminado,Las Varillas,2026-09-03,Renuncia,Inactivo
+EMP0280,Camila,Torres,AR07,Administrador de infraestructura,2025-12-19,Tiempo indeterminado,Córdoba,,,Activo
+EMP0281,Florencia,Aguirre,AR03,Supervisor comercial,2025-12-17,Tiempo indeterminado,Villa María,,,Activo
+EMP0282,Martín,Sánchez,AR01,Auxiliar administrativo,2025-12-10,Tiempo indeterminado,Villa María,,,Activo
+EMP0283,Joaquín,Silva,AR06,Analista de cobranzas,2025-12-01,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0284,Carolina,Martínez,AR03,Ejecutivo comercial,2025-12-22,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0285,Camila,Sosa,AR05,Supervisor de operaciones,2025-12-28,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0286,Agustina,Sánchez,AR05,Técnico operativo,2026-01-04,Tiempo indeterminado,Córdoba,,,Activo
+EMP0287,Pablo,Acosta,AR05,Técnico operativo,2026-01-12,Tiempo indeterminado,Córdoba,,,Activo
+EMP0288,Lucía,Díaz,AR04,Operario de depósito,2026-01-19,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0289,Bruno,Ríos,AR03,Ejecutivo comercial,2026-01-11,Tiempo indeterminado,Villa María,2026-02-25,Renuncia,Inactivo
+EMP0290,Victoria,Navarro,AR03,Ejecutivo comercial,2026-01-26,Tiempo indeterminado,Córdoba,,,Activo
+EMP0291,Milagros,Molina,AR06,Analista contable,2026-02-22,Tiempo indeterminado,Villa María,,,Activo
+EMP0292,Micaela,Aguirre,AR05,Analista de operaciones,2026-02-07,Tiempo indeterminado,Villa María,,,Activo
+EMP0293,Federico,Díaz,AR05,Técnico operativo,2026-02-18,Tiempo indeterminado,Villa María,,,Activo
+EMP0294,Martín,Funes,AR04,Coordinador de distribución,2026-02-13,Tiempo indeterminado,Las Varillas,2026-09-08,Finalización de contrato,Inactivo
+EMP0295,Santiago,López,AR05,Técnico operativo,2026-03-15,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0296,Florencia,Ibarra,AR01,Auxiliar administrativo,2026-03-14,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0297,Tomás,Vega,AR05,Analista de operaciones,2026-03-01,Tiempo indeterminado,San Francisco,,,Activo
+EMP0298,Catalina,Fernández,AR05,Analista de operaciones,2026-03-06,Tiempo indeterminado,Villa María,,,Activo
+EMP0299,Joaquín,Sosa,AR01,Analista administrativo,2026-03-10,Tiempo indeterminado,Córdoba,,,Activo
+EMP0300,Pablo,Romero,AR04,Coordinador de distribución,2026-03-26,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0301,Nicolás,Rodríguez,AR06,Analista de cobranzas,2026-03-03,Tiempo indeterminado,Córdoba,,,Activo
+EMP0302,Facundo,Ríos,AR05,Supervisor de operaciones,2026-03-05,Tiempo indeterminado,San Francisco,,,Activo
+EMP0303,Carolina,Navarro,AR05,Técnico operativo,2026-04-10,Tiempo indeterminado,San Francisco,,,Activo
+EMP0304,Facundo,Molina,AR04,Operario de depósito,2026-04-14,Tiempo indeterminado,San Francisco,,,Activo
+EMP0305,Paula,Herrera,AR03,Representante de ventas,2026-04-26,Tiempo indeterminado,Córdoba,,,Activo
+EMP0306,Carolina,Gómez,AR01,Coordinador administrativo,2026-04-28,Plazo fijo,San Francisco,,,Activo
+EMP0307,Micaela,Benítez,AR05,Analista de operaciones,2026-04-21,Plazo fijo,Córdoba,,,Activo
+EMP0308,Tomás,Sosa,AR03,Representante de ventas,2026-04-19,Tiempo indeterminado,San Francisco,2026-04-20,Renuncia,Inactivo
+EMP0309,Agustina,Romero,AR01,Analista administrativo,2026-04-11,Tiempo indeterminado,San Francisco,,,Activo
+EMP0310,Micaela,Navarro,AR07,Soporte técnico,2026-05-02,Tiempo indeterminado,Córdoba,2026-11-01,Renuncia,Inactivo
+EMP0311,Micaela,Funes,AR05,Técnico operativo,2026-05-23,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0312,Gonzalo,López,AR02,Generalista de RRHH,2026-05-14,Plazo fijo,Villa María,,,Activo
+EMP0313,Tomás,Rodríguez,AR03,Ejecutivo comercial,2026-05-25,Tiempo indeterminado,Las Varillas,2026-10-02,Renuncia,Inactivo
+EMP0314,Tomás,Aguirre,AR03,Ejecutivo comercial,2026-05-03,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0315,Benjamín,Gómez,AR03,Ejecutivo comercial,2026-05-08,Tiempo indeterminado,San Francisco,,,Activo
+EMP0316,Federico,Molina,AR05,Analista de operaciones,2026-05-15,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0317,Valentina,Díaz,AR07,Administrador de infraestructura,2026-05-11,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0318,Victoria,Castro,AR07,Administrador de infraestructura,2026-06-07,Tiempo indeterminado,Las Varillas,2026-09-09,Renuncia,Inactivo
+EMP0319,Paula,Molina,AR05,Supervisor de operaciones,2026-06-13,Tiempo indeterminado,Las Varillas,2026-08-26,Renuncia,Inactivo
+EMP0320,Agustina,Benítez,AR04,Analista de logística,2026-06-26,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0321,Catalina,Torres,AR03,Representante de ventas,2026-06-24,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0322,Martín,Funes,AR05,Analista de operaciones,2026-06-05,Tiempo indeterminado,Córdoba,,,Activo
+EMP0323,Pablo,Herrera,AR01,Coordinador administrativo,2026-06-06,Tiempo indeterminado,Villa María,,,Activo
+EMP0324,Rocío,Martínez,AR03,Ejecutivo comercial,2026-07-25,Tiempo indeterminado,Villa María,,,Activo
+EMP0325,Franco,Navarro,AR03,Ejecutivo comercial,2026-07-01,Plazo fijo,Villa María,2026-09-20,Reestructuración,Inactivo
+EMP0326,Tomás,Martínez,AR05,Analista de operaciones,2026-07-06,Tiempo indeterminado,San Francisco,,,Activo
+EMP0327,Franco,Ponce,AR06,Auxiliar de pagos,2026-07-09,Tiempo indeterminado,Las Varillas,2026-07-18,Renuncia,Inactivo
+EMP0328,Federico,Ruiz,AR06,Analista contable,2026-07-10,Plazo fijo,Las Varillas,,,Activo
+EMP0329,Leandro,Álvarez,AR07,Administrador de infraestructura,2026-08-10,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0330,Benjamín,García,AR04,Coordinador de distribución,2026-08-28,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0331,Milagros,Ponce,AR07,Analista de sistemas,2026-08-20,Tiempo indeterminado,Villa María,,,Activo
+EMP0332,Catalina,Castro,AR03,Representante de ventas,2026-08-18,Tiempo indeterminado,Las Varillas,2026-09-05,Finalización de contrato,Inactivo
+EMP0333,Pablo,Ponce,AR05,Técnico operativo,2026-08-22,Tiempo indeterminado,Las Varillas,2026-12-27,Renuncia,Inactivo
+EMP0334,Julieta,García,AR01,Coordinador administrativo,2026-08-25,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0335,Nicolás,López,AR05,Técnico operativo,2026-08-01,Tiempo indeterminado,Villa María,,,Activo
+EMP0336,Mateo,Torres,AR05,Técnico operativo,2026-08-05,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0337,Joaquín,Medina,AR01,Analista administrativo,2026-09-04,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0338,Leandro,Torres,AR04,Analista de logística,2026-09-21,Tiempo indeterminado,San Francisco,,,Activo
+EMP0339,Benjamín,Funes,AR02,Asistente de selección,2026-09-17,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0340,Catalina,Funes,AR03,Supervisor comercial,2026-09-23,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0341,Nicolás,Pérez,AR01,Auxiliar administrativo,2026-10-01,Tiempo indeterminado,San Francisco,,,Activo
+EMP0342,Rocío,Cabrera,AR05,Supervisor de operaciones,2026-10-22,Tiempo indeterminado,Villa María,,,Activo
+EMP0343,Rocío,Herrera,AR03,Representante de ventas,2026-10-13,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0344,Facundo,Silva,AR05,Técnico operativo,2026-10-03,Tiempo indeterminado,Villa María,,,Activo
+EMP0345,Franco,Herrera,AR05,Analista de operaciones,2026-11-11,Tiempo indeterminado,Villa María,,,Activo
+EMP0346,Julieta,Torres,AR04,Coordinador de distribución,2026-11-09,Tiempo indeterminado,Córdoba,,,Activo
+EMP0347,Federico,Gómez,AR01,Coordinador administrativo,2026-11-06,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0348,Sofía,Silva,AR03,Supervisor comercial,2026-11-06,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0349,Rocío,Benítez,AR06,Auxiliar de pagos,2026-11-16,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0350,Pablo,Ponce,AR03,Representante de ventas,2026-12-27,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0351,Bruno,Gómez,AR02,Generalista de RRHH,2026-12-01,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0352,Martín,Ponce,AR05,Técnico operativo,2026-12-09,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0353,Camila,Ponce,AR04,Operario de depósito,2026-12-17,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0354,Benjamín,Navarro,AR04,Operario de depósito,2026-12-02,Tiempo indeterminado,San Francisco,,,Activo
+EMP0355,Martín,Sánchez,AR03,Supervisor comercial,2026-12-15,Tiempo indeterminado,Las Varillas,,,Activo
+EMP0356,Mariana,Ibarra,AR02,Analista de personal,2026-12-11,Tiempo indeterminado,Villa María,,,Activo

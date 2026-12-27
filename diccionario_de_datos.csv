@@ -1,0 +1,15 @@
+﻿archivo,campo,definicion,tipo
+dim_areas.csv,id_area,Código único del área,Texto
+dim_areas.csv,nombre_area,Nombre del sector,Texto
+dim_areas.csv,descripcion,Descripción general del sector,Texto
+maestro_empleados.csv,id_empleado,Identificador ficticio único,Texto
+maestro_empleados.csv,id_area,Área asignada; relación con dim_areas,Texto
+maestro_empleados.csv,fecha_ingreso,Fecha de incorporación,Fecha AAAA-MM-DD
+maestro_empleados.csv,fecha_baja,Fecha de egreso; vacío si sigue activo,Fecha AAAA-MM-DD
+maestro_empleados.csv,estado_al_2026_12_31,Estado al cierre del período,Activo/Inactivo
+movimientos_personal.csv,id_movimiento,Identificador único del movimiento,Texto
+movimientos_personal.csv,id_empleado,Empleado al que corresponde el movimiento,Texto
+movimientos_personal.csv,tipo_movimiento,Alta o baja,Texto
+movimientos_personal.csv,fecha_movimiento,Fecha efectiva del movimiento,Fecha AAAA-MM-DD
+dotacion_mensual_por_area.csv,periodo,Mes de referencia,AAAA-MM
+dotacion_mensual_por_area.csv,dotacion_fin_mes,Cantidad activa al cierre del mes,Entero
