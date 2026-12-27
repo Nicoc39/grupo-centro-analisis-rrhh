@@ -18,6 +18,14 @@ El trabajo incluye:
 - Cálculo de indicadores de personal.
 - Desarrollo de un dashboard para visualizar los resultados.
 
+## Metodología
+
+1. Organización de los datos en tablas de referencia, empleados, movimientos y dotación mensual.
+2. Validación de identificadores, fechas, áreas y tipos de movimientos.
+3. Cálculo de indicadores de dotación, altas, bajas y rotación.
+4. Análisis de la evolución temporal y distribución por área.
+5. Visualización de resultados mediante un dashboard interactivo.
+
 ## Principales resultados
 
 | Indicador | Resultado |
