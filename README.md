@@ -46,6 +46,7 @@ La dotación pasó de 223 empleados en enero de 2025 a 268 en diciembre de 2026.
 ## Dashboard
 
 [Ver dashboard interactivo en Looker Studio](https://datastudio.google.com/reporting/fd362039-5201-4d0c-bbf5-4b27be341157)
+![Dashboard de Recursos Humanos](dashboard.png)
 
 El informe permite consultar:
 - Evolución mensual de la dotación.
